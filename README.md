@@ -53,12 +53,7 @@
 
 - <img width="773" height="552" alt="image" src="https://github.com/user-attachments/assets/9feeb91c-49ec-4206-831b-172ddd627e43" />
 
-- Product Passport
 
-- 
-- Product Traceability
-- Product Events
-- Quality Inspection
 
 ## 10. Installation & Setup
 - Prerequisites
