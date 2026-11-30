@@ -18,10 +18,10 @@
 - Integration between Business Central and Power Apps
 
 ## 4. Key Features & Modules
-### 4.1 Product Passport
-### 4.2 Product Traceability
-### 4.3 Product Event Management
-### 4.4 Quality Inspection
+### Product Passport
+###  Product Traceability
+###  Product Event Management
+###  Quality Inspection
 
 ## 5. Technology Stack
 - Microsoft Dynamics 365 Business Central
@@ -50,7 +50,12 @@
 
 ## 9. Screenshots / Application Demo
 - Power Apps Home Screen
+
+- <img width="773" height="552" alt="image" src="https://github.com/user-attachments/assets/9feeb91c-49ec-4206-831b-172ddd627e43" />
+
 - Product Passport
+
+- 
 - Product Traceability
 - Product Events
 - Quality Inspection
@@ -72,6 +77,7 @@
 - Extended Product Lifecycle Tracking
 
 ## 14. Developer Contribution
+```
 
 NexTrace/
 │
@@ -99,3 +105,4 @@ NexTrace/
     ├── Traceability.png
     ├── ProductEvents.png
     └── QualityInspection.png
+```
